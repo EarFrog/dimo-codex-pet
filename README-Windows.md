@@ -1,0 +1,46 @@
+# 迪莫 — Windows 版 Codex 宠物
+
+这是已经完成逐帧修复并通过检查的迪莫动画版本。
+
+- 名称：迪莫
+- 备注：这是一只可爱的迪莫
+- 动画尺寸：1536 × 1872
+- 动画帧数：118 帧
+- 动画时长：约 24.8 秒
+
+## 自动安装
+
+1. 先把 ZIP 完整解压到一个普通文件夹，不要直接在压缩包预览窗口里运行。
+2. 双击 `install.cmd`。
+3. 安装完成后打开 Codex，进入“设置 > 宠物”，点击“刷新”。
+4. 选择“迪莫”。如果宠物没有显示，可在任务中输入 `/pet` 唤醒。
+
+安装位置：
+
+`%USERPROFILE%\.codex\pets\dimo-retina-sharp`
+
+安装器会先校验动画文件。如果目标位置已经有同名迪莫，会在覆盖前创建带时间戳的备份文件夹。
+
+## 手动安装
+
+如果脚本无法运行，把下面这个完整文件夹：
+
+`pet\dimo-retina-sharp`
+
+复制到：
+
+`%USERPROFILE%\.codex\pets\`
+
+最终应存在：
+
+`%USERPROFILE%\.codex\pets\dimo-retina-sharp\pet.json`
+
+`%USERPROFILE%\.codex\pets\dimo-retina-sharp\spritesheet-complete-row.png`
+
+然后回到 Codex 的“设置 > 宠物”，点击“刷新”并选择“迪莫”。
+
+## 注意
+
+- Windows Codex 使用 Windows 用户目录中的 `.codex`。即使 Codex 的代理运行在 WSL 中，也应安装到上面的 Windows 路径。
+- 如果 Windows 或 Codex 开启了“减少动态效果”，宠物可能只显示为静态图。
+- 请保留文件夹名 `dimo-retina-sharp`，不要只复制单个 PNG。
