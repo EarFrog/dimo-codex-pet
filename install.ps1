@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $PetId = "dimo-retina-sharp"
-$ExpectedSpriteSha256 = "f9f8f72579da3ea52c08a8d82e8bdab67d929890544ad165912370c251edf2a9"
+$ExpectedSpriteSha256 = "a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f"
 $SourceDir = Join-Path $PSScriptRoot "pet\$PetId"
 $SourceManifest = Join-Path $SourceDir "pet.json"
 $SourceSprite = Join-Path $SourceDir "spritesheet-complete-row.png"

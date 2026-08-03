@@ -3,7 +3,7 @@
 set -euo pipefail
 
 pet_id="dimo-retina-sharp"
-expected_sprite_sha256="f9f8f72579da3ea52c08a8d82e8bdab67d929890544ad165912370c251edf2a9"
+expected_sprite_sha256="a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f"
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 source_dir="$script_dir/pet/$pet_id"
 source_manifest="$source_dir/pet.json"
