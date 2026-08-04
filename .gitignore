@@ -3,3 +3,25 @@ Thumbs.db
 Desktop.ini
 *.backup-*
 *.tmp
+*.zip
+
+**/__pycache__/
+**/.venv/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Reproducible pipeline outputs. Keep source scripts and selected QA only.
+**/backups/
+**/work/
+**/frames/
+**/cells-*/
+**/cutouts-*/
+**/source-*/
+**/segmented-*/
+**/tight-*/
+**/chromium-captures/
+**/dense-sequences-*/
+**/candidates/
+scripts/v1/vendor/
+scripts/v2/vendor/

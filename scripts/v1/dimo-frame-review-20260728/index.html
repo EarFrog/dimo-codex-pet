@@ -1,0 +1,1774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>迪莫逐帧问题标注</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #111;
+      color: #f5f5f5;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #111; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      padding: 16px 20px; background: rgba(17,17,17,.96);
+      border-bottom: 1px solid #333; backdrop-filter: blur(12px);
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .help { margin: 0; color: #bbb; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    nav a, .state-header a, .open-original {
+      color: #8ac7ff; text-decoration: none;
+    }
+    nav a {
+      padding: 6px 10px; border-radius: 999px; background: #222;
+    }
+    main { padding: 18px 20px 110px; }
+    .state-section {
+      scroll-margin-top: 130px; margin: 0 auto 34px; max-width: 1560px;
+    }
+    .state-header {
+      display: flex; justify-content: space-between; align-items: end;
+      gap: 20px; margin-bottom: 12px;
+    }
+    .state-header h2 { margin: 0; font-size: 22px; }
+    .state-header p { margin: 4px 0 0; color: #999; }
+    .frame-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 12px;
+    }
+    .frame-card {
+      position: relative; padding: 10px; border: 2px solid #303030;
+      border-radius: 14px; background: #1b1b1b; cursor: pointer;
+      outline: none; transition: border-color .15s, transform .15s;
+    }
+    .frame-card:hover, .frame-card:focus {
+      border-color: #777; transform: translateY(-1px);
+    }
+    .frame-card.selected {
+      border-color: #ff5757; box-shadow: 0 0 0 2px rgba(255,87,87,.2);
+    }
+    .frame-id { font-weight: 750; font-size: 18px; }
+    .frame-kind {
+      position: absolute; right: 10px; top: 11px;
+      color: #aaa; font-size: 13px;
+    }
+    .frame-image {
+      display: grid; place-items: center; margin: 9px 0;
+      min-height: 312px; border-radius: 10px;
+      background-color: #333;
+      background-image:
+        linear-gradient(45deg, #444 25%, transparent 25%),
+        linear-gradient(-45deg, #444 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #444 75%),
+        linear-gradient(-45deg, transparent 75%, #444 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+      overflow: hidden;
+    }
+    .frame-image img {
+      width: 288px; height: 312px; object-fit: contain;
+      image-rendering: auto;
+    }
+    .open-original {
+      display: inline-block; padding: 5px 2px;
+    }
+    .selection-bar {
+      position: fixed; left: 50%; bottom: 18px; z-index: 30;
+      transform: translateX(-50%); display: flex; align-items: center;
+      gap: 12px; width: min(920px, calc(100% - 30px));
+      padding: 12px 14px; border: 1px solid #444; border-radius: 14px;
+      background: rgba(28,28,28,.97); box-shadow: 0 12px 40px #000;
+    }
+    #selection { flex: 1; color: #ddd; overflow-wrap: anywhere; }
+    button {
+      border: 0; border-radius: 10px; padding: 9px 13px;
+      background: #4aa3ff; color: #07111b; font-weight: 700; cursor: pointer;
+    }
+    button.secondary { background: #333; color: #ddd; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>迪莫逐帧问题标注 · 114 张</h1>
+    <p class="help">
+      点击有问题的图片，底部会汇总帧号；然后点“复制帧号”发给我。
+      source 是原关键帧，midpoint 是补间帧。
+    </p>
+    <nav><a href="#idle">待机</a><a href="#waving">挥手</a><a href="#jumping">跳跃</a><a href="#waiting">等待 / 需要输入</a><a href="#running">工作中</a><a href="#running-right">向右移动</a><a href="#running-left">向左移动</a><a href="#failed">失败</a><a href="#review">检查 / 审阅</a></nav>
+  </header>
+  <main>
+            <section class="state-section" id="idle">
+              <header class="state-header">
+                <div>
+                  <h2>待机</h2>
+                  <p>idle · 12 帧</p>
+                </div>
+                <a href="contact-sheets/idle.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="idle-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-00">
+                  <div class="frame-id">idle-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-00.png" width="192" height="208"
+                         alt="idle-00">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-01">
+                  <div class="frame-id">idle-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-01.png" width="192" height="208"
+                         alt="idle-01">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-02">
+                  <div class="frame-id">idle-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-02.png" width="192" height="208"
+                         alt="idle-02">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-03">
+                  <div class="frame-id">idle-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-03.png" width="192" height="208"
+                         alt="idle-03">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-04">
+                  <div class="frame-id">idle-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-04.png" width="192" height="208"
+                         alt="idle-04">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-05">
+                  <div class="frame-id">idle-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-05.png" width="192" height="208"
+                         alt="idle-05">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-06">
+                  <div class="frame-id">idle-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-06.png" width="192" height="208"
+                         alt="idle-06">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-07">
+                  <div class="frame-id">idle-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-07.png" width="192" height="208"
+                         alt="idle-07">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-08">
+                  <div class="frame-id">idle-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-08.png" width="192" height="208"
+                         alt="idle-08">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-09">
+                  <div class="frame-id">idle-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-09.png" width="192" height="208"
+                         alt="idle-09">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="idle-10">
+                  <div class="frame-id">idle-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-10.png" width="192" height="208"
+                         alt="idle-10">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="idle-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="idle-11">
+                  <div class="frame-id">idle-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/idle/idle-11.png" width="192" height="208"
+                         alt="idle-11">
+                  </div>
+                  <a class="open-original" href="assets/idle/idle-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="waving">
+              <header class="state-header">
+                <div>
+                  <h2>挥手</h2>
+                  <p>waving · 8 帧</p>
+                </div>
+                <a href="contact-sheets/waving.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="waving-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="waving-00">
+                  <div class="frame-id">waving-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-00.png" width="192" height="208"
+                         alt="waving-00">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waving-01">
+                  <div class="frame-id">waving-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-01.png" width="192" height="208"
+                         alt="waving-01">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="waving-02">
+                  <div class="frame-id">waving-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-02.png" width="192" height="208"
+                         alt="waving-02">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waving-03">
+                  <div class="frame-id">waving-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-03.png" width="192" height="208"
+                         alt="waving-03">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="waving-04">
+                  <div class="frame-id">waving-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-04.png" width="192" height="208"
+                         alt="waving-04">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waving-05">
+                  <div class="frame-id">waving-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-05.png" width="192" height="208"
+                         alt="waving-05">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="waving-06">
+                  <div class="frame-id">waving-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-06.png" width="192" height="208"
+                         alt="waving-06">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waving-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waving-07">
+                  <div class="frame-id">waving-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waving/waving-07.png" width="192" height="208"
+                         alt="waving-07">
+                  </div>
+                  <a class="open-original" href="assets/waving/waving-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="jumping">
+              <header class="state-header">
+                <div>
+                  <h2>跳跃</h2>
+                  <p>jumping · 10 帧</p>
+                </div>
+                <a href="contact-sheets/jumping.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="jumping-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="jumping-00">
+                  <div class="frame-id">jumping-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-00.png" width="192" height="208"
+                         alt="jumping-00">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="jumping-01">
+                  <div class="frame-id">jumping-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-01.png" width="192" height="208"
+                         alt="jumping-01">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="jumping-02">
+                  <div class="frame-id">jumping-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-02.png" width="192" height="208"
+                         alt="jumping-02">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="jumping-03">
+                  <div class="frame-id">jumping-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-03.png" width="192" height="208"
+                         alt="jumping-03">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="jumping-04">
+                  <div class="frame-id">jumping-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-04.png" width="192" height="208"
+                         alt="jumping-04">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="jumping-05">
+                  <div class="frame-id">jumping-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-05.png" width="192" height="208"
+                         alt="jumping-05">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="jumping-06">
+                  <div class="frame-id">jumping-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-06.png" width="192" height="208"
+                         alt="jumping-06">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="jumping-07">
+                  <div class="frame-id">jumping-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-07.png" width="192" height="208"
+                         alt="jumping-07">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="jumping-08">
+                  <div class="frame-id">jumping-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-08.png" width="192" height="208"
+                         alt="jumping-08">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="jumping-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="jumping-09">
+                  <div class="frame-id">jumping-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/jumping/jumping-09.png" width="192" height="208"
+                         alt="jumping-09">
+                  </div>
+                  <a class="open-original" href="assets/jumping/jumping-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="waiting">
+              <header class="state-header">
+                <div>
+                  <h2>等待 / 需要输入</h2>
+                  <p>waiting · 12 帧</p>
+                </div>
+                <a href="contact-sheets/waiting.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="waiting-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-00">
+                  <div class="frame-id">waiting-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-00.png" width="192" height="208"
+                         alt="waiting-00">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-01">
+                  <div class="frame-id">waiting-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-01.png" width="192" height="208"
+                         alt="waiting-01">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-02">
+                  <div class="frame-id">waiting-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-02.png" width="192" height="208"
+                         alt="waiting-02">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-03">
+                  <div class="frame-id">waiting-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-03.png" width="192" height="208"
+                         alt="waiting-03">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-04">
+                  <div class="frame-id">waiting-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-04.png" width="192" height="208"
+                         alt="waiting-04">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-05">
+                  <div class="frame-id">waiting-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-05.png" width="192" height="208"
+                         alt="waiting-05">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-06">
+                  <div class="frame-id">waiting-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-06.png" width="192" height="208"
+                         alt="waiting-06">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-07">
+                  <div class="frame-id">waiting-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-07.png" width="192" height="208"
+                         alt="waiting-07">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-08">
+                  <div class="frame-id">waiting-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-08.png" width="192" height="208"
+                         alt="waiting-08">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-09">
+                  <div class="frame-id">waiting-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-09.png" width="192" height="208"
+                         alt="waiting-09">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="waiting-10">
+                  <div class="frame-id">waiting-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-10.png" width="192" height="208"
+                         alt="waiting-10">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="waiting-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="waiting-11">
+                  <div class="frame-id">waiting-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/waiting/waiting-11.png" width="192" height="208"
+                         alt="waiting-11">
+                  </div>
+                  <a class="open-original" href="assets/waiting/waiting-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="running">
+              <header class="state-header">
+                <div>
+                  <h2>工作中</h2>
+                  <p>running · 12 帧</p>
+                </div>
+                <a href="contact-sheets/running.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="running-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-00">
+                  <div class="frame-id">running-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-00.png" width="192" height="208"
+                         alt="running-00">
+                  </div>
+                  <a class="open-original" href="assets/running/running-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-01">
+                  <div class="frame-id">running-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-01.png" width="192" height="208"
+                         alt="running-01">
+                  </div>
+                  <a class="open-original" href="assets/running/running-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-02">
+                  <div class="frame-id">running-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-02.png" width="192" height="208"
+                         alt="running-02">
+                  </div>
+                  <a class="open-original" href="assets/running/running-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-03">
+                  <div class="frame-id">running-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-03.png" width="192" height="208"
+                         alt="running-03">
+                  </div>
+                  <a class="open-original" href="assets/running/running-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-04">
+                  <div class="frame-id">running-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-04.png" width="192" height="208"
+                         alt="running-04">
+                  </div>
+                  <a class="open-original" href="assets/running/running-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-05">
+                  <div class="frame-id">running-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-05.png" width="192" height="208"
+                         alt="running-05">
+                  </div>
+                  <a class="open-original" href="assets/running/running-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-06">
+                  <div class="frame-id">running-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-06.png" width="192" height="208"
+                         alt="running-06">
+                  </div>
+                  <a class="open-original" href="assets/running/running-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-07">
+                  <div class="frame-id">running-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-07.png" width="192" height="208"
+                         alt="running-07">
+                  </div>
+                  <a class="open-original" href="assets/running/running-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-08">
+                  <div class="frame-id">running-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-08.png" width="192" height="208"
+                         alt="running-08">
+                  </div>
+                  <a class="open-original" href="assets/running/running-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-09">
+                  <div class="frame-id">running-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-09.png" width="192" height="208"
+                         alt="running-09">
+                  </div>
+                  <a class="open-original" href="assets/running/running-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-10">
+                  <div class="frame-id">running-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-10.png" width="192" height="208"
+                         alt="running-10">
+                  </div>
+                  <a class="open-original" href="assets/running/running-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-11">
+                  <div class="frame-id">running-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running/running-11.png" width="192" height="208"
+                         alt="running-11">
+                  </div>
+                  <a class="open-original" href="assets/running/running-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="running-right">
+              <header class="state-header">
+                <div>
+                  <h2>向右移动</h2>
+                  <p>running-right · 16 帧</p>
+                </div>
+                <a href="contact-sheets/running-right.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="running-right-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-00">
+                  <div class="frame-id">running-right-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-00.png" width="192" height="208"
+                         alt="running-right-00">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-01">
+                  <div class="frame-id">running-right-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-01.png" width="192" height="208"
+                         alt="running-right-01">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-02">
+                  <div class="frame-id">running-right-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-02.png" width="192" height="208"
+                         alt="running-right-02">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-03">
+                  <div class="frame-id">running-right-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-03.png" width="192" height="208"
+                         alt="running-right-03">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-04">
+                  <div class="frame-id">running-right-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-04.png" width="192" height="208"
+                         alt="running-right-04">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-05">
+                  <div class="frame-id">running-right-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-05.png" width="192" height="208"
+                         alt="running-right-05">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-06">
+                  <div class="frame-id">running-right-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-06.png" width="192" height="208"
+                         alt="running-right-06">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-07">
+                  <div class="frame-id">running-right-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-07.png" width="192" height="208"
+                         alt="running-right-07">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-08">
+                  <div class="frame-id">running-right-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-08.png" width="192" height="208"
+                         alt="running-right-08">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-09">
+                  <div class="frame-id">running-right-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-09.png" width="192" height="208"
+                         alt="running-right-09">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-10">
+                  <div class="frame-id">running-right-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-10.png" width="192" height="208"
+                         alt="running-right-10">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-11">
+                  <div class="frame-id">running-right-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-11.png" width="192" height="208"
+                         alt="running-right-11">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-12"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-12">
+                  <div class="frame-id">running-right-12</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-12.png" width="192" height="208"
+                         alt="running-right-12">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-12.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-13"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-13">
+                  <div class="frame-id">running-right-13</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-13.png" width="192" height="208"
+                         alt="running-right-13">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-13.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-14"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-right-14">
+                  <div class="frame-id">running-right-14</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-14.png" width="192" height="208"
+                         alt="running-right-14">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-14.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-right-15"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-right-15">
+                  <div class="frame-id">running-right-15</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-right/running-right-15.png" width="192" height="208"
+                         alt="running-right-15">
+                  </div>
+                  <a class="open-original" href="assets/running-right/running-right-15.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="running-left">
+              <header class="state-header">
+                <div>
+                  <h2>向左移动</h2>
+                  <p>running-left · 16 帧</p>
+                </div>
+                <a href="contact-sheets/running-left.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="running-left-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-00">
+                  <div class="frame-id">running-left-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-00.png" width="192" height="208"
+                         alt="running-left-00">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-01">
+                  <div class="frame-id">running-left-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-01.png" width="192" height="208"
+                         alt="running-left-01">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-02">
+                  <div class="frame-id">running-left-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-02.png" width="192" height="208"
+                         alt="running-left-02">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-03">
+                  <div class="frame-id">running-left-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-03.png" width="192" height="208"
+                         alt="running-left-03">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-04">
+                  <div class="frame-id">running-left-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-04.png" width="192" height="208"
+                         alt="running-left-04">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-05">
+                  <div class="frame-id">running-left-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-05.png" width="192" height="208"
+                         alt="running-left-05">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-06">
+                  <div class="frame-id">running-left-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-06.png" width="192" height="208"
+                         alt="running-left-06">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-07">
+                  <div class="frame-id">running-left-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-07.png" width="192" height="208"
+                         alt="running-left-07">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-08">
+                  <div class="frame-id">running-left-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-08.png" width="192" height="208"
+                         alt="running-left-08">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-09">
+                  <div class="frame-id">running-left-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-09.png" width="192" height="208"
+                         alt="running-left-09">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-10">
+                  <div class="frame-id">running-left-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-10.png" width="192" height="208"
+                         alt="running-left-10">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-11">
+                  <div class="frame-id">running-left-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-11.png" width="192" height="208"
+                         alt="running-left-11">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-12"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-12">
+                  <div class="frame-id">running-left-12</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-12.png" width="192" height="208"
+                         alt="running-left-12">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-12.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-13"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-13">
+                  <div class="frame-id">running-left-13</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-13.png" width="192" height="208"
+                         alt="running-left-13">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-13.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-14"
+                         data-kind="source" tabindex="0"
+                         aria-label="running-left-14">
+                  <div class="frame-id">running-left-14</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-14.png" width="192" height="208"
+                         alt="running-left-14">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-14.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="running-left-15"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="running-left-15">
+                  <div class="frame-id">running-left-15</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/running-left/running-left-15.png" width="192" height="208"
+                         alt="running-left-15">
+                  </div>
+                  <a class="open-original" href="assets/running-left/running-left-15.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="failed">
+              <header class="state-header">
+                <div>
+                  <h2>失败</h2>
+                  <p>failed · 16 帧</p>
+                </div>
+                <a href="contact-sheets/failed.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="failed-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-00">
+                  <div class="frame-id">failed-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-00.png" width="192" height="208"
+                         alt="failed-00">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-01">
+                  <div class="frame-id">failed-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-01.png" width="192" height="208"
+                         alt="failed-01">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-02">
+                  <div class="frame-id">failed-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-02.png" width="192" height="208"
+                         alt="failed-02">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-03">
+                  <div class="frame-id">failed-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-03.png" width="192" height="208"
+                         alt="failed-03">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-04">
+                  <div class="frame-id">failed-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-04.png" width="192" height="208"
+                         alt="failed-04">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-05">
+                  <div class="frame-id">failed-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-05.png" width="192" height="208"
+                         alt="failed-05">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-06">
+                  <div class="frame-id">failed-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-06.png" width="192" height="208"
+                         alt="failed-06">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-07">
+                  <div class="frame-id">failed-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-07.png" width="192" height="208"
+                         alt="failed-07">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-08">
+                  <div class="frame-id">failed-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-08.png" width="192" height="208"
+                         alt="failed-08">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-09">
+                  <div class="frame-id">failed-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-09.png" width="192" height="208"
+                         alt="failed-09">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-10">
+                  <div class="frame-id">failed-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-10.png" width="192" height="208"
+                         alt="failed-10">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-11">
+                  <div class="frame-id">failed-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-11.png" width="192" height="208"
+                         alt="failed-11">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-12"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-12">
+                  <div class="frame-id">failed-12</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-12.png" width="192" height="208"
+                         alt="failed-12">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-12.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-13"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-13">
+                  <div class="frame-id">failed-13</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-13.png" width="192" height="208"
+                         alt="failed-13">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-13.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-14"
+                         data-kind="source" tabindex="0"
+                         aria-label="failed-14">
+                  <div class="frame-id">failed-14</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-14.png" width="192" height="208"
+                         alt="failed-14">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-14.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="failed-15"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="failed-15">
+                  <div class="frame-id">failed-15</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/failed/failed-15.png" width="192" height="208"
+                         alt="failed-15">
+                  </div>
+                  <a class="open-original" href="assets/failed/failed-15.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+
+            <section class="state-section" id="review">
+              <header class="state-header">
+                <div>
+                  <h2>检查 / 审阅</h2>
+                  <p>review · 12 帧</p>
+                </div>
+                <a href="contact-sheets/review.png" target="_blank">
+                  打开本组总览图
+                </a>
+              </header>
+              <div class="frame-grid">
+
+                <article class="frame-card" data-frame="review-00"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-00">
+                  <div class="frame-id">review-00</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-00.png" width="192" height="208"
+                         alt="review-00">
+                  </div>
+                  <a class="open-original" href="assets/review/review-00.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-01"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-01">
+                  <div class="frame-id">review-01</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-01.png" width="192" height="208"
+                         alt="review-01">
+                  </div>
+                  <a class="open-original" href="assets/review/review-01.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-02"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-02">
+                  <div class="frame-id">review-02</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-02.png" width="192" height="208"
+                         alt="review-02">
+                  </div>
+                  <a class="open-original" href="assets/review/review-02.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-03"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-03">
+                  <div class="frame-id">review-03</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-03.png" width="192" height="208"
+                         alt="review-03">
+                  </div>
+                  <a class="open-original" href="assets/review/review-03.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-04"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-04">
+                  <div class="frame-id">review-04</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-04.png" width="192" height="208"
+                         alt="review-04">
+                  </div>
+                  <a class="open-original" href="assets/review/review-04.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-05"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-05">
+                  <div class="frame-id">review-05</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-05.png" width="192" height="208"
+                         alt="review-05">
+                  </div>
+                  <a class="open-original" href="assets/review/review-05.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-06"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-06">
+                  <div class="frame-id">review-06</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-06.png" width="192" height="208"
+                         alt="review-06">
+                  </div>
+                  <a class="open-original" href="assets/review/review-06.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-07"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-07">
+                  <div class="frame-id">review-07</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-07.png" width="192" height="208"
+                         alt="review-07">
+                  </div>
+                  <a class="open-original" href="assets/review/review-07.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-08"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-08">
+                  <div class="frame-id">review-08</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-08.png" width="192" height="208"
+                         alt="review-08">
+                  </div>
+                  <a class="open-original" href="assets/review/review-08.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-09"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-09">
+                  <div class="frame-id">review-09</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-09.png" width="192" height="208"
+                         alt="review-09">
+                  </div>
+                  <a class="open-original" href="assets/review/review-09.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-10"
+                         data-kind="source" tabindex="0"
+                         aria-label="review-10">
+                  <div class="frame-id">review-10</div>
+                  <div class="frame-kind">source</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-10.png" width="192" height="208"
+                         alt="review-10">
+                  </div>
+                  <a class="open-original" href="assets/review/review-10.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+                <article class="frame-card" data-frame="review-11"
+                         data-kind="midpoint" tabindex="0"
+                         aria-label="review-11">
+                  <div class="frame-id">review-11</div>
+                  <div class="frame-kind">midpoint</div>
+                  <div class="frame-image">
+                    <img src="assets/review/review-11.png" width="192" height="208"
+                         alt="review-11">
+                  </div>
+                  <a class="open-original" href="assets/review/review-11.png"
+                     target="_blank">查看原图</a>
+                </article>
+
+              </div>
+            </section>
+            </main>
+  <aside class="selection-bar">
+    <div id="selection">尚未选择问题帧</div>
+    <button class="secondary" id="clear">清空</button>
+    <button id="copy">复制帧号</button>
+  </aside>
+  <script>
+    const selected = new Set();
+    const selection = document.querySelector("#selection");
+    function updateSelection() {
+      const ids = [...selected].sort();
+      selection.textContent = ids.length
+        ? `已选择 ${ids.length} 张：${ids.join("、")}`
+        : "尚未选择问题帧";
+    }
+    function toggleCard(card) {
+      const id = card.dataset.frame;
+      if (selected.has(id)) selected.delete(id);
+      else selected.add(id);
+      card.classList.toggle("selected", selected.has(id));
+      updateSelection();
+    }
+    document.querySelectorAll(".frame-card").forEach((card) => {
+      card.addEventListener("click", (event) => {
+        if (event.target.closest("a")) return;
+        toggleCard(card);
+      });
+      card.addEventListener("keydown", (event) => {
+        if (event.key === " " || event.key === "Enter") {
+          event.preventDefault();
+          toggleCard(card);
+        }
+      });
+    });
+    document.querySelector("#clear").addEventListener("click", () => {
+      selected.clear();
+      document.querySelectorAll(".frame-card.selected")
+        .forEach((card) => card.classList.remove("selected"));
+      updateSelection();
+    });
+    document.querySelector("#copy").addEventListener("click", async () => {
+      const ids = [...selected].sort();
+      const text = ids.length
+        ? `有问题的帧：${ids.join("、")}`
+        : "尚未选择问题帧";
+      await navigator.clipboard.writeText(text);
+      const button = document.querySelector("#copy");
+      button.textContent = "已复制";
+      setTimeout(() => button.textContent = "复制帧号", 1200);
+    });
+  </script>
+</body>
+</html>

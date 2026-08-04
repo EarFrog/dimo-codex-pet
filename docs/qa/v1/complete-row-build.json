@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "source": "${DIMO_WORKSPACE}/dimo-frame-by-frame-run-20260803/final/spritesheet-frame-stable-delta.png",
+  "sourceSha256": "4c8c57786e4398204ad06e0649a51330d55292ef1f4cc5465310a007ec3a8fe0",
+  "output": "${DIMO_WORKSPACE}/dimo-frame-by-frame-run-20260803/final/spritesheet-complete-row.png",
+  "outputSha256": "a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f",
+  "sourceBytes": 20313740,
+  "outputBytes": 27274287,
+  "decodedPixelsExact": true,
+  "decodedDurationsExact": true,
+  "frameCount": 459,
+  "durationMs": 24834,
+  "firstFrameRectangle": [
+    1536,
+    1872,
+    0,
+    0
+  ],
+  "subsequentFrameRectangle": [
+    1152,
+    208,
+    0,
+    0
+  ],
+  "allSubsequentFramesUseCompleteDisplayRow": true,
+  "runtimeScript": false,
+  "extraJavascriptTimer": false
+}

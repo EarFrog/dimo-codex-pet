@@ -1,0 +1,462 @@
+{
+  "ok": true,
+  "framesAnalyzed": 456,
+  "rebuiltKnotFrames": 114,
+  "pixelExactUnchangedFrames": 342,
+  "structuralMetrics": {
+    "overall": {
+      "upper_body_jerk": {
+        "before": {
+          "median": 1.7927,
+          "p95": 11.4481,
+          "maximum": 44.9707
+        },
+        "after": {
+          "median": 1.2866,
+          "p95": 7.2155,
+          "maximum": 31.3891
+        },
+        "p95ReductionPercent": 36.97,
+        "maximumReductionPercent": 30.2
+      },
+      "bbox_size_jerk": {
+        "before": {
+          "median": 2.2361,
+          "p95": 15.3538,
+          "maximum": 77.026
+        },
+        "after": {
+          "median": 2.2361,
+          "p95": 8.2462,
+          "maximum": 77.026
+        },
+        "p95ReductionPercent": 46.29,
+        "maximumReductionPercent": 0.0
+      },
+      "mass_jerk_pct": {
+        "before": {
+          "median": 0.5306,
+          "p95": 4.13,
+          "maximum": 12.0382
+        },
+        "after": {
+          "median": 0.6493,
+          "p95": 3.4126,
+          "maximum": 11.9401
+        },
+        "p95ReductionPercent": 17.37,
+        "maximumReductionPercent": 0.81
+      }
+    },
+    "states": {
+      "idle": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 0.4341,
+            "p95": 0.9794,
+            "maximum": 1.5149
+          },
+          "after": {
+            "median": 0.3143,
+            "p95": 0.7076,
+            "maximum": 1.0376
+          },
+          "p95ReductionPercent": 27.75,
+          "maximumReductionPercent": 31.51
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 1.0,
+            "p95": 6.861,
+            "maximum": 12.3693
+          },
+          "after": {
+            "median": 1.0,
+            "p95": 3.1623,
+            "maximum": 4.1231
+          },
+          "p95ReductionPercent": 53.91,
+          "maximumReductionPercent": 66.67
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.2962,
+            "p95": 0.68,
+            "maximum": 0.9169
+          },
+          "after": {
+            "median": 0.2743,
+            "p95": 0.8839,
+            "maximum": 1.0178
+          },
+          "p95ReductionPercent": -29.99,
+          "maximumReductionPercent": -11.0
+        }
+      },
+      "running-right": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 3.0497,
+            "p95": 12.3135,
+            "maximum": 24.07
+          },
+          "after": {
+            "median": 2.8883,
+            "p95": 8.0056,
+            "maximum": 9.4445
+          },
+          "p95ReductionPercent": 34.99,
+          "maximumReductionPercent": 60.76
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 3.0811,
+            "p95": 11.094,
+            "maximum": 16.6433
+          },
+          "after": {
+            "median": 2.2361,
+            "p95": 5.6161,
+            "maximum": 9.2195
+          },
+          "p95ReductionPercent": 49.38,
+          "maximumReductionPercent": 44.61
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.7658,
+            "p95": 3.9284,
+            "maximum": 6.4158
+          },
+          "after": {
+            "median": 0.8762,
+            "p95": 2.8991,
+            "maximum": 3.102
+          },
+          "p95ReductionPercent": 26.2,
+          "maximumReductionPercent": 51.65
+        }
+      },
+      "running-left": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 3.663,
+            "p95": 14.5946,
+            "maximum": 30.9498
+          },
+          "after": {
+            "median": 1.9558,
+            "p95": 6.9296,
+            "maximum": 11.8177
+          },
+          "p95ReductionPercent": 52.52,
+          "maximumReductionPercent": 61.82
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 3.1623,
+            "p95": 15.572,
+            "maximum": 19.2094
+          },
+          "after": {
+            "median": 3.0,
+            "p95": 7.7811,
+            "maximum": 9.0
+          },
+          "p95ReductionPercent": 50.03,
+          "maximumReductionPercent": 53.15
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.506,
+            "p95": 4.906,
+            "maximum": 7.117
+          },
+          "after": {
+            "median": 0.7972,
+            "p95": 4.4207,
+            "maximum": 5.7142
+          },
+          "p95ReductionPercent": 9.89,
+          "maximumReductionPercent": 19.71
+        }
+      },
+      "running": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 1.7735,
+            "p95": 7.7764,
+            "maximum": 17.596
+          },
+          "after": {
+            "median": 1.295,
+            "p95": 4.1429,
+            "maximum": 7.0717
+          },
+          "p95ReductionPercent": 46.72,
+          "maximumReductionPercent": 59.81
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 3.0,
+            "p95": 15.3407,
+            "maximum": 29.2062
+          },
+          "after": {
+            "median": 2.2361,
+            "p95": 6.679,
+            "maximum": 8.2462
+          },
+          "p95ReductionPercent": 56.46,
+          "maximumReductionPercent": 71.77
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.8226,
+            "p95": 2.8096,
+            "maximum": 4.3167
+          },
+          "after": {
+            "median": 0.6233,
+            "p95": 2.5119,
+            "maximum": 3.8854
+          },
+          "p95ReductionPercent": 10.6,
+          "maximumReductionPercent": 9.99
+        }
+      },
+      "jumping": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 2.856,
+            "p95": 9.9448,
+            "maximum": 20.0462
+          },
+          "after": {
+            "median": 1.5861,
+            "p95": 5.18,
+            "maximum": 6.7442
+          },
+          "p95ReductionPercent": 47.91,
+          "maximumReductionPercent": 66.36
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 4.1231,
+            "p95": 18.1811,
+            "maximum": 36.2215
+          },
+          "after": {
+            "median": 2.9142,
+            "p95": 10.0064,
+            "maximum": 14.0
+          },
+          "p95ReductionPercent": 44.96,
+          "maximumReductionPercent": 61.35
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.8151,
+            "p95": 6.3558,
+            "maximum": 12.0382
+          },
+          "after": {
+            "median": 0.952,
+            "p95": 4.2431,
+            "maximum": 9.3566
+          },
+          "p95ReductionPercent": 33.24,
+          "maximumReductionPercent": 22.28
+        }
+      },
+      "waving": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 0.7792,
+            "p95": 2.3859,
+            "maximum": 3.4462
+          },
+          "after": {
+            "median": 0.7156,
+            "p95": 2.2011,
+            "maximum": 2.3592
+          },
+          "p95ReductionPercent": 7.75,
+          "maximumReductionPercent": 31.54
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 2.0,
+            "p95": 6.2068,
+            "maximum": 10.0499
+          },
+          "after": {
+            "median": 2.0,
+            "p95": 6.928,
+            "maximum": 8.2462
+          },
+          "p95ReductionPercent": -11.62,
+          "maximumReductionPercent": 17.95
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.5832,
+            "p95": 2.7092,
+            "maximum": 2.9398
+          },
+          "after": {
+            "median": 0.5101,
+            "p95": 2.4927,
+            "maximum": 2.769
+          },
+          "p95ReductionPercent": 7.99,
+          "maximumReductionPercent": 5.81
+        }
+      },
+      "review": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 2.9265,
+            "p95": 12.7208,
+            "maximum": 15.9443
+          },
+          "after": {
+            "median": 1.9993,
+            "p95": 9.3994,
+            "maximum": 18.423
+          },
+          "p95ReductionPercent": 26.11,
+          "maximumReductionPercent": -15.55
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 3.0,
+            "p95": 10.2956,
+            "maximum": 26.0192
+          },
+          "after": {
+            "median": 2.2361,
+            "p95": 9.703,
+            "maximum": 14.3178
+          },
+          "p95ReductionPercent": 5.76,
+          "maximumReductionPercent": 44.97
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.5049,
+            "p95": 4.602,
+            "maximum": 11.9401
+          },
+          "after": {
+            "median": 0.8589,
+            "p95": 3.7189,
+            "maximum": 11.9401
+          },
+          "p95ReductionPercent": 19.19,
+          "maximumReductionPercent": 0.0
+        }
+      },
+      "waiting": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 1.6796,
+            "p95": 8.4964,
+            "maximum": 9.0013
+          },
+          "after": {
+            "median": 1.2319,
+            "p95": 7.4136,
+            "maximum": 9.9829
+          },
+          "p95ReductionPercent": 12.74,
+          "maximumReductionPercent": -10.91
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 2.2361,
+            "p95": 37.7976,
+            "maximum": 77.026
+          },
+          "after": {
+            "median": 2.2361,
+            "p95": 35.8066,
+            "maximum": 77.026
+          },
+          "p95ReductionPercent": 5.27,
+          "maximumReductionPercent": 0.0
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.3517,
+            "p95": 4.1703,
+            "maximum": 10.4142
+          },
+          "after": {
+            "median": 0.7804,
+            "p95": 4.3062,
+            "maximum": 4.917
+          },
+          "p95ReductionPercent": -3.26,
+          "maximumReductionPercent": 52.79
+        }
+      },
+      "failed": {
+        "upper_body_jerk": {
+          "before": {
+            "median": 1.5748,
+            "p95": 17.519,
+            "maximum": 44.9707
+          },
+          "after": {
+            "median": 1.2291,
+            "p95": 15.6931,
+            "maximum": 31.3891
+          },
+          "p95ReductionPercent": 10.42,
+          "maximumReductionPercent": 30.2
+        },
+        "bbox_size_jerk": {
+          "before": {
+            "median": 2.2361,
+            "p95": 12.8889,
+            "maximum": 28.3019
+          },
+          "after": {
+            "median": 2.2361,
+            "p95": 6.8987,
+            "maximum": 14.8661
+          },
+          "p95ReductionPercent": 46.48,
+          "maximumReductionPercent": 47.47
+        },
+        "mass_jerk_pct": {
+          "before": {
+            "median": 0.5646,
+            "p95": 3.112,
+            "maximum": 8.6348
+          },
+          "after": {
+            "median": 0.572,
+            "p95": 3.3469,
+            "maximum": 4.305
+          },
+          "p95ReductionPercent": -7.55,
+          "maximumReductionPercent": 50.14
+        }
+      }
+    }
+  },
+  "displayCadenceAt60Hz": {
+    "before30ms": {
+      "1": 91,
+      "2": 365
+    },
+    "after33_33_34ms": {
+      "2": 456
+    },
+    "singleRefreshFramesRemoved": 91
+  },
+  "durationMs": 24834,
+  "referenceVideoDurationMs": 24834
+}
