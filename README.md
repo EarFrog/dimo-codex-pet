@@ -1,10 +1,10 @@
-# Dimo for Codex / Codex 迪莫宠物
+# Dimo v1 Official for Codex / Codex 迪莫 v1 正式版
 
 <p align="center">
   <img src="pet/dimo-retina-sharp/spritesheet-complete-row.png" alt="Dimo animated pet" width="192">
 </p>
 
-一个为 Codex 桌面应用制作的迪莫动画宠物。它包含 9 组状态动画，可直接安装到 Codex 的自定义宠物目录。
+这是推荐日常使用的迪莫 v1 正式版。它包含 9 组状态动画，可直接安装到 Codex 的自定义宠物目录。
 
 > 这是非官方粉丝项目，与腾讯或《洛克王国》无关联，也未获得其背书。角色相关权利归其各自权利人所有。详情见 [NOTICE.md](NOTICE.md)。
 
@@ -17,7 +17,7 @@ chmod +x install.sh
 ./install.sh
 ```
 
-安装完成后，在 Codex 中打开“设置 > 宠物”，点击“刷新”，然后选择“迪莫”。如果宠物没有显示，可在任务中输入 `/pet`。
+安装完成后，在 Codex 中打开“设置 > 宠物”，点击“刷新”，然后选择“迪莫 v1 正式版”。如果宠物没有显示，可在任务中输入 `/pet`。
 
 ### Windows
 
@@ -32,9 +32,10 @@ chmod +x install.sh
 
 最终目录内应同时存在 `pet.json` 和 `spritesheet-complete-row.png`。
 
-## 资源规格
+## v1 正式版资源规格
 
-- Codex 精灵图版本：v1（9 行）
+- 发布版本：v1.0.0（正式版）
+- Codex 精灵图协议：v1（9 行）
 - 尺寸：1536 × 1872
 - 单元格：192 × 208
 - 动画帧：459 个编码帧（456 个动作帧）
@@ -51,6 +52,6 @@ chmod +x install.sh
 
 ---
 
-An animated Dimo desktop pet for the Codex app, with nine state rows packaged as a legacy Codex v1 atlas.
+The official Dimo v1 release for the Codex app, with nine state rows packaged as a legacy Codex v1 atlas.
 
 Install with `./install.sh` on macOS/Linux or `install.cmd` on Windows, then refresh the pet list in Codex Settings. The installer code and documentation are MIT-licensed. Character artwork is fan-made derivative material and is excluded from the MIT license; see [NOTICE.md](NOTICE.md).

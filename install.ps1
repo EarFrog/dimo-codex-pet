@@ -47,6 +47,6 @@ if ($InstalledSha256 -ne $ExpectedSpriteSha256) {
 }
 
 Write-Host ""
-Write-Host "Dimo was installed successfully."
-Write-Host "Open Codex > Settings > Pets, select Refresh, then choose Dimo."
+Write-Host "Dimo v1 Official was installed successfully."
+Write-Host "Open Codex > Settings > Pets, select Refresh, then choose Dimo v1 Official."
 Write-Host "Use /pet in a task if you need to wake the pet."

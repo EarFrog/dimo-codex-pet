@@ -44,6 +44,6 @@ cp "$source_manifest" "$target_dir/pet.json"
 cp "$source_sprite" "$target_dir/spritesheet-complete-row.png"
 
 echo
-echo "Dimo was installed successfully."
-echo "Open Codex > Settings > Pets, select Refresh, then choose Dimo."
+echo "Dimo v1 Official was installed successfully."
+echo "Open Codex > Settings > Pets, select Refresh, then choose Dimo v1 Official."
 echo "Use /pet in a task if you need to wake the pet."
