@@ -1,1 +1,1 @@
-a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f  pet/dimo-retina-sharp/spritesheet-complete-row.png
+da6a8fe34a3dea6324014fd03db608f3d3a5f45e416e487f169ff3a739e0a450  pet/dimo-retina-sharp-v2-beta/spritesheet-complete-row.png

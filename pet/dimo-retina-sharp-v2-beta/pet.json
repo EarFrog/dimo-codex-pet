@@ -1,0 +1,6 @@
+{
+  "id": "dimo-retina-sharp-v2-beta",
+  "displayName": "迪莫 v2 Beta",
+  "description": "按视频素材逐帧还原的实验版本",
+  "spritesheetPath": "spritesheet-complete-row.png"
+}

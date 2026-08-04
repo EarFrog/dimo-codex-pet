@@ -2,8 +2,8 @@
 
 set -euo pipefail
 
-pet_id="dimo-retina-sharp"
-expected_sprite_sha256="a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f"
+pet_id="dimo-retina-sharp-v2-beta"
+expected_sprite_sha256="da6a8fe34a3dea6324014fd03db608f3d3a5f45e416e487f169ff3a739e0a450"
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 source_dir="$script_dir/pet/$pet_id"
 source_manifest="$source_dir/pet.json"
@@ -44,6 +44,6 @@ cp "$source_manifest" "$target_dir/pet.json"
 cp "$source_sprite" "$target_dir/spritesheet-complete-row.png"
 
 echo
-echo "Dimo v1 Official was installed successfully."
-echo "Open Codex > Settings > Pets, select Refresh, then choose Dimo v1 Official."
+echo "Dimo v2 Beta was installed successfully."
+echo "Open Codex > Settings > Pets, select Refresh, then choose Dimo v2 Beta."
 echo "Use /pet in a task if you need to wake the pet."

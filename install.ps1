@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 
-$PetId = "dimo-retina-sharp"
-$ExpectedSpriteSha256 = "a11cfe952b4292ed27270e0f1108dbd9a75ff12357575c1850b7d9557cbdb49f"
+$PetId = "dimo-retina-sharp-v2-beta"
+$ExpectedSpriteSha256 = "da6a8fe34a3dea6324014fd03db608f3d3a5f45e416e487f169ff3a739e0a450"
 $SourceDir = Join-Path $PSScriptRoot "pet\$PetId"
 $SourceManifest = Join-Path $SourceDir "pet.json"
 $SourceSprite = Join-Path $SourceDir "spritesheet-complete-row.png"
@@ -47,6 +47,6 @@ if ($InstalledSha256 -ne $ExpectedSpriteSha256) {
 }
 
 Write-Host ""
-Write-Host "Dimo v1 Official was installed successfully."
-Write-Host "Open Codex > Settings > Pets, select Refresh, then choose Dimo v1 Official."
+Write-Host "Dimo v2 Beta was installed successfully."
+Write-Host "Open Codex > Settings > Pets, select Refresh, then choose Dimo v2 Beta."
 Write-Host "Use /pet in a task if you need to wake the pet."
