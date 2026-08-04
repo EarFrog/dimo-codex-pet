@@ -30,6 +30,10 @@ v1 的目录按实际制作顺序保存：
 
 这些脚本保留了原制作阶段的输入/输出约定。先从各文件顶部的常量和命令行参数确认输入，再按阶段运行；生成的 `frames/`、`work/`、`cells-*` 和截图目录不会提交到 Git。
 
+## v2 beta 阶段
+
+`dev/dimo_2.0.0` 的 `dimo-video-faithful-run-20260803` 以参考视频的每一帧为权威输入：先解码中心区域和前景实例，再跟踪紧裁切、净化背景与统一角色尺度，最后审计 745 个单元格、封装 APNG，并用 Chromium 验证播放和内存表现。逐步入口是同目录中的 `decode_*`、`extract_*`、`make_*`、`refine_*`、`normalize_*`、`audit_*`、`build_*` 和 `verify_*` 文件。
+
 ## 常用环境变量
 
 - `DIMO_RUN_DIR`：覆盖 Chromium QA 脚本的阶段目录。
@@ -37,5 +41,6 @@ v1 的目录按实际制作顺序保存：
 - `DIMO_PROFILE_DIR`：覆盖 Chromium 内存测试的临时用户目录。
 - `RIFE_HOME`：指向包含 `rife-ncnn-vulkan` 和 `rife-v4.6` 的目录。
 - `DIMO_INSTALLED_APNG`：覆盖裁切审计所比较的已安装 APNG。
+- `DIMO_SOURCE_VIDEO`：v2 报告中记录的可选视频标识或本地路径；脚本实际读取已解码的 `--source-dir`。
 
 最终产物必须与分支 README 中记录的尺寸、帧数和 SHA-256 一致。精选构建报告和时间线接触表见 [`qa/README.md`](qa/README.md)。

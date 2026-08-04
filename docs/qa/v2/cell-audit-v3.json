@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "frameCount": 745,
+  "fps": 30,
+  "durationMs": 24834,
+  "minimumMargin": 7,
+  "hiddenRgbPixels": 0,
+  "maximumHorizontalAnchorRoundingResidualPx": 0.4976904761904848,
+  "maximumVerticalAnchorRoundingResidualPx": 0.4976904761904848,
+  "removedFlowerFragmentCount": 561,
+  "bboxWidthRange": [
+    55,
+    150
+  ],
+  "bboxHeightRange": [
+    67,
+    131
+  ],
+  "qaSheets": {
+    "energy-sweep": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/qa/dense-sequences-v3/energy-sweep.png",
+    "dash": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/qa/dense-sequences-v3/dash.png",
+    "charge-release": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/qa/dense-sequences-v3/charge-release.png",
+    "failed-frame-recovery": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/qa/dense-sequences-v3/failed-frame-recovery.png",
+    "chant-settle": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/qa/dense-sequences-v3/chant-settle.png"
+  }
+}

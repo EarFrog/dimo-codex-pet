@@ -11,4 +11,4 @@ JSON 报告中的 `${DIMO_WORKSPACE}` 是制作工作区占位符，不是必需
 - `v1/chromium-render-report.json`：浏览器端播放验证。
 - `v1/frame-stable-timeline-contact.png`：最终时间线接触表。
 
-`dev/dimo_2.0.0` 分支另含 `docs/qa/v2/`，用于记录视频忠实版 beta 的构建与浏览器验证。
+`dev/dimo_2.0.0` 分支另含 `docs/qa/v2/`：最终 APNG 构建报告、745 帧单元格审计、Chromium 播放验证和 v3 接触表。完整的逐帧预览和密集序列图仍按可再生中间产物处理，不提交到 Git。

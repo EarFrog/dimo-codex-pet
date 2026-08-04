@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "output": "${DIMO_WORKSPACE}/dimo-video-faithful-run-20260803/final/spritesheet-video-faithful-complete-row.png",
+  "outputSha256": "da6a8fe34a3dea6324014fd03db608f3d3a5f45e416e487f169ff3a739e0a450",
+  "outputBytes": 17085571,
+  "dimensions": [
+    1536,
+    1872
+  ],
+  "frameCount": 745,
+  "fps": 30,
+  "durationMs": 24834,
+  "durationCounts": {
+    "33": 496,
+    "34": 249
+  },
+  "decodedHiddenRgbPixels": 0,
+  "allIdleSlotsSynchronized": true,
+  "nonIdleRowsExact": true,
+  "decodedCellsExact": true,
+  "firstFrameRectangle": [
+    1536,
+    1872,
+    0,
+    0
+  ],
+  "subsequentFrameRectangle": [
+    1152,
+    208,
+    0,
+    0
+  ],
+  "allSubsequentFramesUseCompleteDisplayRow": true,
+  "runtimeScript": false,
+  "extraJavascriptTimer": false
+}

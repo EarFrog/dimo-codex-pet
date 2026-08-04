@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "renderer": "Google Chrome via Playwright",
+  "screenshotsChecked": 12,
+  "uniqueRenderedFrames": 12,
+  "allIdleSlotsSynchronized": true,
+  "frames": [
+    {
+      "file": "background-00500ms.png",
+      "sha256Rgb": "4b8b4ba03203adc3d32a5b872388375f00f95851d7594b7a368cb9a149acfa41",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        40,
+        72,
+        131,
+        173
+      ],
+      "margin": 35
+    },
+    {
+      "file": "background-01800ms.png",
+      "sha256Rgb": "7111f929daa39bf49497a1c73bd9e5359fc1a53f218973a1627a25d246ffcd00",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        33,
+        79,
+        135,
+        173
+      ],
+      "margin": 33
+    },
+    {
+      "file": "background-05000ms.png",
+      "sha256Rgb": "091d69de7881ee01cb542e8a995f344c821c90335765bd59359c7fb2d03b2c59",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        34,
+        78,
+        119,
+        162
+      ],
+      "margin": 34
+    },
+    {
+      "file": "background-07000ms.png",
+      "sha256Rgb": "3d84962332f3208141feb902cacdb255b35494bb1e89ef83d349c80a7ced7731",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        47,
+        40,
+        129,
+        140
+      ],
+      "margin": 40
+    },
+    {
+      "file": "background-09000ms.png",
+      "sha256Rgb": "9de815bf660b19732b637263ece147ae064a71048b56d4754cae5d407cc9a0a7",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        40,
+        71,
+        111,
+        172
+      ],
+      "margin": 36
+    },
+    {
+      "file": "background-13000ms.png",
+      "sha256Rgb": "3297e9960f9c7379fb28819b3ab7bb11476d80548b8c2f481c51459063b60255",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        35,
+        80,
+        117,
+        163
+      ],
+      "margin": 35
+    },
+    {
+      "file": "background-16000ms.png",
+      "sha256Rgb": "dec8df442bcba0ea9e7b2b792bb75a4e0a971f431d42e95519ba4c327936962c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        27,
+        58,
+        120,
+        148
+      ],
+      "margin": 27
+    },
+    {
+      "file": "background-17667ms.png",
+      "sha256Rgb": "1067b8e04a16b70c2cdefb9f33750778b39c66cb2d56a6a07e34c7e6f0eca3c8",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        29,
+        46,
+        128,
+        123
+      ],
+      "margin": 29
+    },
+    {
+      "file": "background-19000ms.png",
+      "sha256Rgb": "6766a3b3685327ebb1b41c84576c5cf89fdb86d69b79a8810ce86d3680c28136",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        40,
+        71,
+        119,
+        172
+      ],
+      "margin": 36
+    },
+    {
+      "file": "background-21000ms.png",
+      "sha256Rgb": "cbc568def59219a56dae103b83864eb5da752be59e6dd7cc7a28c67c1dac575d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        35,
+        73,
+        124,
+        174
+      ],
+      "margin": 34
+    },
+    {
+      "file": "background-23000ms.png",
+      "sha256Rgb": "96b41ac1b8d3ddb9d7e87b88d01b6fb3acea3caf39ea79929f6d11f8bc70b0ab",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        40,
+        71,
+        125,
+        171
+      ],
+      "margin": 37
+    },
+    {
+      "file": "background-24600ms.png",
+      "sha256Rgb": "644df2dc55618a1aa7ab1690f5ccfa192edbe510932affa65dfbdfef3381b320",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBBox": [
+        34,
+        78,
+        115,
+        174
+      ],
+      "margin": 34
+    }
+  ],
+  "errors": []
+}

@@ -23,5 +23,10 @@ node_modules/
 **/chromium-captures/
 **/dense-sequences-*/
 **/candidates/
+scripts/**/assets/
+scripts/**/background-reference/
+scripts/**/final/
+scripts/**/qa/*
+!scripts/**/qa/chromium-test.html
 scripts/v1/vendor/
 scripts/v2/vendor/
