@@ -1,0 +1,1467 @@
+{
+  "ok": true,
+  "renderer": "Google Chrome via Playwright",
+  "cssCellSize": [
+    192,
+    208
+  ],
+  "cssBackgroundSize": "800% 900%",
+  "screenshotsChecked": 132,
+  "uniqueRenderedFrames": 126,
+  "allIdleSlotsSynchronized": true,
+  "frames": [
+    {
+      "file": "background-00993ms.png",
+      "sha256Rgb": "4b224c83b5c223a3f53090447c3007835e634f27dc84c7b2abb0ddb053a3d4b2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-02003ms.png",
+      "sha256Rgb": "d7ccfe4ef71fe6809f5fb5ed36663c97bb9683dd99a6c45224e3b0d9e34db1d4",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-02136ms.png",
+      "sha256Rgb": "310c23f53487d47f1d32eff26c641c8ee18b3793d77287c73a73cf2308ffeaef",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-02270ms.png",
+      "sha256Rgb": "41f929360258117d1bff1ad886bdd2061f5fe2e2dc3373f2f7099043f073f076",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-02403ms.png",
+      "sha256Rgb": "58ab274d17bd7d33b49cde88ba017bd9c0da64ac9cf3a7a67f060512aeb8c7ee",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        5,
+        187,
+        203
+      ]
+    },
+    {
+      "file": "background-02536ms.png",
+      "sha256Rgb": "ff318e3a1c63d3be12370191200d84588d4da75246442c75af3e883338384f58",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        5,
+        187,
+        203
+      ]
+    },
+    {
+      "file": "background-02670ms.png",
+      "sha256Rgb": "61b6ff60d89cd2b999c0a83584d576c070d197799bc246f814a5041106b9b1c9",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-02803ms.png",
+      "sha256Rgb": "8e9bc4f3709d54e61aaf94934bd8c941b9d4cd66f0cca33c218ff8834e0fc3ec",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-02936ms.png",
+      "sha256Rgb": "536d395d5292b2dce303ebcfd8e0b9d71839adc8d4e3033fcdcccb9caba33472",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        4,
+        187,
+        202
+      ]
+    },
+    {
+      "file": "background-03070ms.png",
+      "sha256Rgb": "ac9eeb3bb93dd9864732435d50914898b9f1ff94535ea2b6924f6572b366e67e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        6,
+        187,
+        202
+      ]
+    },
+    {
+      "file": "background-03203ms.png",
+      "sha256Rgb": "02fd0988d7956d5d7b179e17e77b19d7ca6e13264b32d76f42b4c1a3fc3cc097",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        4,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-03336ms.png",
+      "sha256Rgb": "1482c847ea4ae5f67c1c70c2640d9945bbc9170b9114bce85f83085575fb5615",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        6,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-03470ms.png",
+      "sha256Rgb": "b33a14d5d64a4b499ae971364b43b91cddc04c694891ff7cddd39154a7975f89",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-03603ms.png",
+      "sha256Rgb": "d868439138bbcb39d0e3b33280deb562e215236731203453b64d92459c523ec3",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        6,
+        187,
+        201
+      ]
+    },
+    {
+      "file": "background-03736ms.png",
+      "sha256Rgb": "b0a7d17e23f6606e57721215c436ce9cdd72de0de1633ab72b39362a6b366cae",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        6,
+        187,
+        202
+      ]
+    },
+    {
+      "file": "background-03870ms.png",
+      "sha256Rgb": "f14471cf4f5c78b83d9946f15fee35fec3eae7a099c11b567af2edc30fd5496a",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        5,
+        185,
+        202
+      ]
+    },
+    {
+      "file": "background-04003ms.png",
+      "sha256Rgb": "ea2803952ac9179648691f9879f1de6ef2f60a55c6a10e77439985b658a30e0c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        9,
+        184,
+        198
+      ]
+    },
+    {
+      "file": "background-04136ms.png",
+      "sha256Rgb": "9334a51e38605c34578da3bf54065b4c66635efab9025119f4554343a678dc6a",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        13,
+        185,
+        195
+      ]
+    },
+    {
+      "file": "background-04270ms.png",
+      "sha256Rgb": "c140a33f51d35f92142002cced3e60ab3dad8e4b1863ffb47cc49551e23032f6",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        10,
+        185,
+        200
+      ]
+    },
+    {
+      "file": "background-04403ms.png",
+      "sha256Rgb": "ce7afcfa5ada4fd59c117f82c9141adefe0bbd77f011b391b6c5f4ab8a022a72",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        6,
+        188,
+        201
+      ]
+    },
+    {
+      "file": "background-04536ms.png",
+      "sha256Rgb": "cb16cfe5c86ef3610589723d24269f76244e3ad5551d3419485ee60c13ce9134",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        6,
+        186,
+        201
+      ]
+    },
+    {
+      "file": "background-05603ms.png",
+      "sha256Rgb": "4b224c83b5c223a3f53090447c3007835e634f27dc84c7b2abb0ddb053a3d4b2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-06570ms.png",
+      "sha256Rgb": "db5ffcf05736cb1810894383175e7574f092aeff633df22de6b822e458f59a76",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        28,
+        188,
+        173
+      ]
+    },
+    {
+      "file": "background-06703ms.png",
+      "sha256Rgb": "c33cc4f2e620741c3dee087a71aa00e8f648f2309c519ca3b1ab1bc1f4ea500e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        16,
+        188,
+        185
+      ]
+    },
+    {
+      "file": "background-06836ms.png",
+      "sha256Rgb": "172e6eecf35095eed1ff294c3b0ce4a6a44db11effd9b204d5b817049188f573",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        15,
+        187,
+        190
+      ]
+    },
+    {
+      "file": "background-06970ms.png",
+      "sha256Rgb": "4a13c9c96d4fc84317db9ac224a4e6edbfbabaf98658a729b60545075b7404e1",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        19,
+        188,
+        189
+      ]
+    },
+    {
+      "file": "background-07103ms.png",
+      "sha256Rgb": "80ed52dbab292d1a7ddc8c2bb9a5d1b0bd03d9d3531a2b6970e16581c735dc76",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        21,
+        188,
+        188
+      ]
+    },
+    {
+      "file": "background-07236ms.png",
+      "sha256Rgb": "649eca929d1b686e25cd1d9c7d392542300f410cba2ce0361d48dd0a0d75a492",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        23,
+        188,
+        186
+      ]
+    },
+    {
+      "file": "background-07370ms.png",
+      "sha256Rgb": "105e231408fe537a72e8902b639e908ac62ea59bb60ec26aa4f21bb03add6655",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        29,
+        182,
+        182
+      ]
+    },
+    {
+      "file": "background-07503ms.png",
+      "sha256Rgb": "afb72bb6e0540bacd3dd8b5753da0496c40cffd3a8989216fc1a8e1309d7f6d1",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        30,
+        184,
+        190
+      ]
+    },
+    {
+      "file": "background-07636ms.png",
+      "sha256Rgb": "02bfc40b3075fc30482b132faede652aea83d54efd098ea54c3a0dcf8f5dbe1e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        31,
+        188,
+        177
+      ]
+    },
+    {
+      "file": "background-07770ms.png",
+      "sha256Rgb": "43a7b1aa4e3e7b9e631e53fad99162e306e7d4abf014f45c1799d06cbbcc5d35",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        40,
+        188,
+        183
+      ]
+    },
+    {
+      "file": "background-07903ms.png",
+      "sha256Rgb": "ce82b2eb1933e2ccf257fbf91f5b0555cf5aa9e87e6997aa2b32ab6a5963b9e2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-08036ms.png",
+      "sha256Rgb": "dbad85200dfd8b15f72585ff2fe3234bbb01137ba5cf86a06daf81111b32f56d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        5,
+        186,
+        203
+      ]
+    },
+    {
+      "file": "background-08170ms.png",
+      "sha256Rgb": "8ef30c8e1abeb671e65d720998195805242aaa6c17d6ad363b65c4e3611f4d5d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        5,
+        184,
+        204
+      ]
+    },
+    {
+      "file": "background-08303ms.png",
+      "sha256Rgb": "3e79143ffe1d0a5a8c82cf935a399dd25f03e8cd0669c543f9104312a63da3c8",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        4,
+        181,
+        204
+      ]
+    },
+    {
+      "file": "background-08436ms.png",
+      "sha256Rgb": "fa2d47bb6fb607cd448c639f3b54082236cb625d61a7470234a921a9e423162d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        13,
+        5,
+        177,
+        203
+      ]
+    },
+    {
+      "file": "background-08570ms.png",
+      "sha256Rgb": "613983a1b4356c47bf093ec237e82337a783358621cf48da4e062a01408e5d7d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        13,
+        6,
+        177,
+        203
+      ]
+    },
+    {
+      "file": "background-08703ms.png",
+      "sha256Rgb": "b4347d8026ef97270d54e7f550aec815e3e594b26b0236227673006251bd57b4",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        15,
+        182,
+        203
+      ]
+    },
+    {
+      "file": "background-08803ms.png",
+      "sha256Rgb": "29f66a31c2bd6b3df8e0406b3ce3ad0e93d12eed01ee65c7996c45004ebb89a1",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        14,
+        42,
+        183,
+        203
+      ]
+    },
+    {
+      "file": "background-08836ms.png",
+      "sha256Rgb": "53384722f9e74453909824d88350c15812952d31653e81584dbf5ae0d6a6043c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        21,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-08870ms.png",
+      "sha256Rgb": "53384722f9e74453909824d88350c15812952d31653e81584dbf5ae0d6a6043c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        21,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-08903ms.png",
+      "sha256Rgb": "79917fd6c8fc179edd1c8838f6d7f920df5c504bdc30351b6e861f87612dbfeb",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        11,
+        180,
+        203
+      ]
+    },
+    {
+      "file": "background-08936ms.png",
+      "sha256Rgb": "2797d2ef002121bfb5e1d1a0f866580d01b512767e7e8fd2c90bd64fface2a37",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        10,
+        180,
+        203
+      ]
+    },
+    {
+      "file": "background-08970ms.png",
+      "sha256Rgb": "2797d2ef002121bfb5e1d1a0f866580d01b512767e7e8fd2c90bd64fface2a37",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        10,
+        180,
+        203
+      ]
+    },
+    {
+      "file": "background-09003ms.png",
+      "sha256Rgb": "c8d034ac9f226db363a5489fe8f81bf94708e071bd2467232574407c89aa5940",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        10,
+        180,
+        203
+      ]
+    },
+    {
+      "file": "background-09036ms.png",
+      "sha256Rgb": "9fce777496537f8e47c4f321bb631470b7d0b26b4212e8d80cf9719f050c334b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        37,
+        155,
+        202
+      ]
+    },
+    {
+      "file": "background-09070ms.png",
+      "sha256Rgb": "402e5a4d1b931ab6f40423b4309d4efeb5cb3c260dcf06e217a6761dbb12a98a",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        26,
+        188,
+        201
+      ]
+    },
+    {
+      "file": "background-09103ms.png",
+      "sha256Rgb": "f51358550adcec154d75869b263b67c31411f821ebc22c47bcfae11f72152187",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        16,
+        183,
+        201
+      ]
+    },
+    {
+      "file": "background-09236ms.png",
+      "sha256Rgb": "cb2453fe947a45ce5b2f1520e12f35891991570b40679ab87fc3a314c858344a",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        8,
+        188,
+        200
+      ]
+    },
+    {
+      "file": "background-09370ms.png",
+      "sha256Rgb": "d7041613d06a23c23488348f208495540b0a494c08721522e3bb7546e219d9de",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        6,
+        185,
+        202
+      ]
+    },
+    {
+      "file": "background-10437ms.png",
+      "sha256Rgb": "4b224c83b5c223a3f53090447c3007835e634f27dc84c7b2abb0ddb053a3d4b2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-11403ms.png",
+      "sha256Rgb": "72c56c1a40cdf933103cbd6abe51ab893be227aa69332fef06a4d2960ba1d930",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        7,
+        187,
+        202
+      ]
+    },
+    {
+      "file": "background-11536ms.png",
+      "sha256Rgb": "f9e45d298e49e140f5b2435783c47604dbf7be25a2ee62433da3d171280405c6",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        11,
+        186,
+        201
+      ]
+    },
+    {
+      "file": "background-11670ms.png",
+      "sha256Rgb": "49bfeaf69b5b9fecc778be3ecd585747289140a68c29a9f4475dd675a05595ba",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        9,
+        187,
+        199
+      ]
+    },
+    {
+      "file": "background-11803ms.png",
+      "sha256Rgb": "6121678c96926775cb88b13fca1cc109fc9639a317cbc75803f0880112c1b21e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        11,
+        186,
+        197
+      ]
+    },
+    {
+      "file": "background-11936ms.png",
+      "sha256Rgb": "1fa0192797b3f87f64c8c8b92ff9bf24337667550b3161d4aa2e8a852c08c607",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        13,
+        187,
+        195
+      ]
+    },
+    {
+      "file": "background-12070ms.png",
+      "sha256Rgb": "47a79aa86735541d98e8fafda2433c9d94e738ce3181532e86bde19cab10f1cb",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        9,
+        185,
+        199
+      ]
+    },
+    {
+      "file": "background-12203ms.png",
+      "sha256Rgb": "e84f5d996a5224b01605b54bb0256606781183691af0ffef272291000e41e01b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        13,
+        187,
+        201
+      ]
+    },
+    {
+      "file": "background-12336ms.png",
+      "sha256Rgb": "db085e22ddea5ecef368d12c4643e913fcfbd7ad2c6064a282b6c9d4fbc08f80",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        24,
+        188,
+        192
+      ]
+    },
+    {
+      "file": "background-12470ms.png",
+      "sha256Rgb": "511330f1a0a7a4a2aba217c9d238c7172c9393965a51942c33db1a7d2bdd5e96",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        20,
+        187,
+        187
+      ]
+    },
+    {
+      "file": "background-12603ms.png",
+      "sha256Rgb": "0b9e8f4e33d4e91f3690df6d3e3d2511c9a9c27de8eacaef4cf384033d831cad",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        7,
+        181,
+        194
+      ]
+    },
+    {
+      "file": "background-12736ms.png",
+      "sha256Rgb": "07f0e8235ba950cfcf14f1a92e752b8a769b2386f218a550c3e11b5d2bc72c97",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        5,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-12870ms.png",
+      "sha256Rgb": "229e6d8c412790bb6a62cf1f0c3e7021814c4cdf1bc3b25d1a798f1cadac124f",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        8,
+        187,
+        202
+      ]
+    },
+    {
+      "file": "background-13003ms.png",
+      "sha256Rgb": "b0804472c3ff2e44ecd26ad18f4f09ae43885e526d2f54d55fc1342c1a377e11",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        22,
+        186,
+        187
+      ]
+    },
+    {
+      "file": "background-13136ms.png",
+      "sha256Rgb": "abab26592f5cf60b29dfeab17dd4dbab2850798d13a5ca501ee2fbff3a74e3e6",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        31,
+        186,
+        180
+      ]
+    },
+    {
+      "file": "background-13270ms.png",
+      "sha256Rgb": "e1fb798558df7e68cb9906617246b6017230671857fd2aa888b012140f6ef1b0",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        35,
+        187,
+        174
+      ]
+    },
+    {
+      "file": "background-13403ms.png",
+      "sha256Rgb": "22a7a56f0f87a302e9e2c902f9484a40f3ae1e5a26cad46cd16ed58ebb7fcac5",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        29,
+        188,
+        176
+      ]
+    },
+    {
+      "file": "background-13536ms.png",
+      "sha256Rgb": "407458c52fc9184aa5eb659df778c494a80520d842ff2fb35b4e093be460abd0",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        29,
+        187,
+        181
+      ]
+    },
+    {
+      "file": "background-13670ms.png",
+      "sha256Rgb": "48c4361a5b02e52ee3e6503fde4a180dfc534b4108df07bfc982a859018531be",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        31,
+        186,
+        184
+      ]
+    },
+    {
+      "file": "background-13803ms.png",
+      "sha256Rgb": "7b8a487a2bbaefb618cf912f66aa84b4a676eb8018c1626bbf42e86a84f233d9",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        28,
+        187,
+        185
+      ]
+    },
+    {
+      "file": "background-13936ms.png",
+      "sha256Rgb": "7905fdfce67f52cc3389a485f78d90cb5b25aaa9164d1485aefeaaed757c1a64",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        27,
+        186,
+        185
+      ]
+    },
+    {
+      "file": "background-14070ms.png",
+      "sha256Rgb": "b694820a313a8ea14fe25095d49d5ffde3f180c44066509f3e465352ed643e2d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        24,
+        187,
+        184
+      ]
+    },
+    {
+      "file": "background-14203ms.png",
+      "sha256Rgb": "6af7a36421f5c1ab31fb8a94a09fc957408ca07f52695f586ac47df37eff57ff",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        35,
+        186,
+        176
+      ]
+    },
+    {
+      "file": "background-14336ms.png",
+      "sha256Rgb": "7978877613c90387ae487afa6720902d44080d6f24aa4adf512583218dd07d2c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        34,
+        186,
+        172
+      ]
+    },
+    {
+      "file": "background-14470ms.png",
+      "sha256Rgb": "77f9db0fefc762b1b7c392f15b078c1b257c92af98ee1715f6eceed81552d079",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        34,
+        188,
+        175
+      ]
+    },
+    {
+      "file": "background-14603ms.png",
+      "sha256Rgb": "4a49432f60f53f2377a2b48deddd0d4075f55c579f82b437c08b81f5bc0ab005",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        35,
+        186,
+        178
+      ]
+    },
+    {
+      "file": "background-14736ms.png",
+      "sha256Rgb": "9bbca2884e44a1507d0a183994efe036d92edc72e7f98fa3dfc10b27885fc982",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        26,
+        182,
+        183
+      ]
+    },
+    {
+      "file": "background-14870ms.png",
+      "sha256Rgb": "67ec56b5b8ce923a6eaa8a5c0ad634b38850aa0cdff165a75127531aefeb95e9",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        22,
+        188,
+        186
+      ]
+    },
+    {
+      "file": "background-15003ms.png",
+      "sha256Rgb": "d7bcc40286b1f6c65867a970d938a7f5c02fe48933c39abcda5c7662b2fd47f8",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        24,
+        186,
+        187
+      ]
+    },
+    {
+      "file": "background-15136ms.png",
+      "sha256Rgb": "f0e640bbec96b5f91d4f72facadfd91c17cf902fc4ae8266b7c0a44c007811d9",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        21,
+        186,
+        186
+      ]
+    },
+    {
+      "file": "background-15270ms.png",
+      "sha256Rgb": "08deef9d2205a77d5444f63355a58c818ca8f05d6e2ad42438a603829d1111fc",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        29,
+        183,
+        180
+      ]
+    },
+    {
+      "file": "background-15403ms.png",
+      "sha256Rgb": "afce647de67550ebfec5d781bb0cf9350ada3f81ea6d1723715c884a2a4ddf50",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        35,
+        186,
+        173
+      ]
+    },
+    {
+      "file": "background-15536ms.png",
+      "sha256Rgb": "9ff38c24b1fac6a7f49d17994636e3b413a9f2e969cf6b3d3e55bec7cafc4c05",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        30,
+        185,
+        176
+      ]
+    },
+    {
+      "file": "background-15670ms.png",
+      "sha256Rgb": "072c88555ccb9675efc7390d917822c7917dc31b192e14a3631dff3212025a3e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        27,
+        187,
+        181
+      ]
+    },
+    {
+      "file": "background-15803ms.png",
+      "sha256Rgb": "1d6d0590ec66ccdf62203e16a5f02f3383fea56024cb4b86ffd785f69004d951",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        27,
+        187,
+        183
+      ]
+    },
+    {
+      "file": "background-15936ms.png",
+      "sha256Rgb": "f50329428aa03818157e4f6be7f6ef043181f5231dedb40a120a56578c3b4714",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        27,
+        187,
+        185
+      ]
+    },
+    {
+      "file": "background-16070ms.png",
+      "sha256Rgb": "67b3b6161fa68c40162746d67726212b173893f02a9b739007294d1263f11930",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        26,
+        188,
+        184
+      ]
+    },
+    {
+      "file": "background-16203ms.png",
+      "sha256Rgb": "8e8a392fc28c64a17d4a58edeed9783f79a4d7e4408c9712b500cbfeb2216c51",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        27,
+        185,
+        184
+      ]
+    },
+    {
+      "file": "background-16336ms.png",
+      "sha256Rgb": "bf4762ae447c210d65d6a041498813dae919e9f9c2f337f8fa30446746e3716d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        32,
+        183,
+        175
+      ]
+    },
+    {
+      "file": "background-16470ms.png",
+      "sha256Rgb": "2d7faacd2c59a9dec078bf988d290dd62aa902ec2c0050752c300989548b9f53",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        34,
+        171,
+        169
+      ]
+    },
+    {
+      "file": "background-16603ms.png",
+      "sha256Rgb": "81ae6131702d9f2f699ebb1b79aba8a11156d7a4f1812077e74bdadc54d5f331",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        37,
+        178,
+        173
+      ]
+    },
+    {
+      "file": "background-16736ms.png",
+      "sha256Rgb": "ddff95882785f5d92275c1c4e678f85dc7e627365a164593f03fb925c2053be3",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        36,
+        184,
+        179
+      ]
+    },
+    {
+      "file": "background-16870ms.png",
+      "sha256Rgb": "d0ba9305f641dfa6c8cdc5a2103cd930a34a63be6ec07eb8bee08eac2be7ffa7",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        25,
+        182,
+        185
+      ]
+    },
+    {
+      "file": "background-17003ms.png",
+      "sha256Rgb": "900d4f51aa75c9ef26f068f97bb368559aadea40df64554ed7313bbcacf4c9b4",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        24,
+        188,
+        188
+      ]
+    },
+    {
+      "file": "background-17136ms.png",
+      "sha256Rgb": "b8fbb463e4788502dcebf0a371ba4f7221ea0623c7c66987420227c5fc8d4c2e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        22,
+        188,
+        188
+      ]
+    },
+    {
+      "file": "background-18202ms.png",
+      "sha256Rgb": "4b224c83b5c223a3f53090447c3007835e634f27dc84c7b2abb0ddb053a3d4b2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    },
+    {
+      "file": "background-19169ms.png",
+      "sha256Rgb": "9fe0060df5e873dd14927aa26a1909e1cfc8fb92cc1e97ffebcfb05af5b474dc",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        9,
+        181,
+        201
+      ]
+    },
+    {
+      "file": "background-19302ms.png",
+      "sha256Rgb": "bc019fd84878872ed5bbd57a8a47813312655b4e1831114977d9acf9ad2231a3",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        21,
+        187,
+        192
+      ]
+    },
+    {
+      "file": "background-19435ms.png",
+      "sha256Rgb": "659a09e906a68a81ec6f1c8f2294d47c91f43a9454e8e4c1f507d34cb9ed81a8",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        22,
+        187,
+        187
+      ]
+    },
+    {
+      "file": "background-19569ms.png",
+      "sha256Rgb": "a5f2ad1dbd2e9f57324aa83dea6595127ae53d9109bf7982a8d04792efbb5a26",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        23,
+        187,
+        184
+      ]
+    },
+    {
+      "file": "background-19702ms.png",
+      "sha256Rgb": "e6c81082fbba5b7ced96c2a0280cb762634dc201361203c196425b1925de5b0b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        30,
+        187,
+        181
+      ]
+    },
+    {
+      "file": "background-19835ms.png",
+      "sha256Rgb": "873aa29d6e0fdfbcbc9e6bf78052faafc8ce688526bc7abcf4bc29f459eff4e5",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        41,
+        188,
+        173
+      ]
+    },
+    {
+      "file": "background-19969ms.png",
+      "sha256Rgb": "d616c755a651d7d1e0f56de89233e3ce6dce47f1755e3ffc710e6be4ddebefb2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        39,
+        187,
+        166
+      ]
+    },
+    {
+      "file": "background-20102ms.png",
+      "sha256Rgb": "5697963766420e1716269014996c086daa59b41d85bd87672ce545189d101ab3",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        7,
+        27,
+        186,
+        175
+      ]
+    },
+    {
+      "file": "background-20235ms.png",
+      "sha256Rgb": "344469410225ff8c74700514e6b0672d811fc78462b4099afaa2cc4875f7750c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        24,
+        187,
+        183
+      ]
+    },
+    {
+      "file": "background-20369ms.png",
+      "sha256Rgb": "9aa395f9ac785ca333914efb66261e42a7d74934229311afa565d7cfe45cdceb",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        30,
+        188,
+        180
+      ]
+    },
+    {
+      "file": "background-20502ms.png",
+      "sha256Rgb": "fd941f59522c24dca0acbab1b20d1eafa0e47236adf0ca7dbceb85a72bc22f6b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        19,
+        181,
+        179
+      ]
+    },
+    {
+      "file": "background-20635ms.png",
+      "sha256Rgb": "c47032e73be91340523ec9d3f7e495e15879ed042cf300cd4c29b769231e7ed8",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        8,
+        176,
+        192
+      ]
+    },
+    {
+      "file": "background-20769ms.png",
+      "sha256Rgb": "d5eaacd1f98dccc5dac0d6e8860490be4e958265d29a4c3b77fd22db1bc82cf5",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        5,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-20902ms.png",
+      "sha256Rgb": "c078b6d354c367081aab6477349c34604cbe33d4aad35e1868c4837d5df16cc5",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        5,
+        181,
+        203
+      ]
+    },
+    {
+      "file": "background-21035ms.png",
+      "sha256Rgb": "3f9d97599ea69d0223d0b2785ebc8dfb6807217f17903695da66c18542551fe6",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        6,
+        179,
+        203
+      ]
+    },
+    {
+      "file": "background-21169ms.png",
+      "sha256Rgb": "7ba700413ba0c0e353f288181d8ca5240578d748b8376dc3193a2af472978a58",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        4,
+        179,
+        203
+      ]
+    },
+    {
+      "file": "background-21302ms.png",
+      "sha256Rgb": "2b2a4726b363db27eb72718b1f5e4625daeb0201e466f1791bef6f783e2b3903",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        9,
+        5,
+        183,
+        203
+      ]
+    },
+    {
+      "file": "background-21435ms.png",
+      "sha256Rgb": "45f4b1a0f4defc79cd92ca16895890051b326c89a7e2f71c62ac4bbe0c633800",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        6,
+        186,
+        201
+      ]
+    },
+    {
+      "file": "background-21569ms.png",
+      "sha256Rgb": "0598529f87f4f3495ee703ac36d854cb2ade717836a6a1f4ea76a5a8afbd8a7c",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        12,
+        187,
+        200
+      ]
+    },
+    {
+      "file": "background-21702ms.png",
+      "sha256Rgb": "0eb65cfdb9086b639311123ec5ab7224d0a297a5a89853b96d4f3df353923544",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        5,
+        20,
+        186,
+        200
+      ]
+    },
+    {
+      "file": "background-21835ms.png",
+      "sha256Rgb": "737ef42e72bfce40bf4963960d60ca3f022e22777f29915ca481b0d6ff9f2001",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        8,
+        6,
+        186,
+        202
+      ]
+    },
+    {
+      "file": "background-21969ms.png",
+      "sha256Rgb": "46f1df392386ac8c073fb389da0b8a9eb49e8e6fbedb091fd5d0e274a28c1b28",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        14,
+        4,
+        182,
+        204
+      ]
+    },
+    {
+      "file": "background-22102ms.png",
+      "sha256Rgb": "b184ed024f729f122289b3a7ea24b3d5c677d4b60afe6d8258c22cd0afab0f3b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        6,
+        181,
+        202
+      ]
+    },
+    {
+      "file": "background-22202ms.png",
+      "sha256Rgb": "1ad5a6a11b119b75ca452e732bfc27c74751df1cace5d334460136787a68a036",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        12,
+        10,
+        182,
+        202
+      ]
+    },
+    {
+      "file": "background-22235ms.png",
+      "sha256Rgb": "2e856592b31c902d6d1ca98af5fdd51136cf152f141a3aea5a4aebf4b7ca4354",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        7,
+        183,
+        199
+      ]
+    },
+    {
+      "file": "background-22269ms.png",
+      "sha256Rgb": "5346da613d98c1567cac139ac3adf23a68034fe4b81ea2bec3518593873bbe89",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        6,
+        183,
+        198
+      ]
+    },
+    {
+      "file": "background-22302ms.png",
+      "sha256Rgb": "2475db69e80a1de5fe48549a706bc97fb73f91c4c944bd862e4b89c8acb3efb2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        4,
+        12,
+        182,
+        197
+      ]
+    },
+    {
+      "file": "background-22335ms.png",
+      "sha256Rgb": "d6f92c34b1d6edea48ce83bd1286c9ad9651f3fb32aa8d21bcddb41a21976a8b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        10,
+        9,
+        188,
+        196
+      ]
+    },
+    {
+      "file": "background-22369ms.png",
+      "sha256Rgb": "f5eca74c3ede09e2eaa2c414ebbb528c756ad541680cfd75dc8e00c5cc2f032d",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        17,
+        8,
+        181,
+        200
+      ]
+    },
+    {
+      "file": "background-22402ms.png",
+      "sha256Rgb": "a642709b65441a7053279fcc7848640b08173e364cf6e202fb66758df700947b",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        19,
+        8,
+        179,
+        200
+      ]
+    },
+    {
+      "file": "background-22435ms.png",
+      "sha256Rgb": "dfa9bc64c56a2aeff59a3b66a2d3dfe48885d5d555cb3ceca1e7953e9ca6261e",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        18,
+        7,
+        176,
+        200
+      ]
+    },
+    {
+      "file": "background-22502ms.png",
+      "sha256Rgb": "56d0b0b89639e97a40c93ad0f26c57230601dc32972bd9cf04e263c3d2315af9",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        16,
+        6,
+        178,
+        201
+      ]
+    },
+    {
+      "file": "background-22635ms.png",
+      "sha256Rgb": "04264d9d716580671119cbeb1797ac133f5b37177169c1b9163a723b18459fb2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        14,
+        4,
+        178,
+        203
+      ]
+    },
+    {
+      "file": "background-22769ms.png",
+      "sha256Rgb": "e24b6bd9a8aeadac73805bb9b13339688e080ca08cd7f471c062d660688431fe",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        11,
+        8,
+        182,
+        203
+      ]
+    },
+    {
+      "file": "background-23860ms.png",
+      "sha256Rgb": "4b224c83b5c223a3f53090447c3007835e634f27dc84c7b2abb0ddb053a3d4b2",
+      "allSixIdleSlotsIdentical": true,
+      "foregroundBbox": [
+        6,
+        5,
+        185,
+        203
+      ]
+    }
+  ],
+  "errors": []
+}

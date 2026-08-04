@@ -1,0 +1,11 @@
+{
+  "name": "dimo-codex-pet-build-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.9.0",
+  "description": "Build and Chromium QA dependencies for the Dimo Codex pet.",
+  "dependencies": {
+    "playwright-core": "1.62.0"
+  }
+}
